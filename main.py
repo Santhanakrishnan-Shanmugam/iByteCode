@@ -76,6 +76,7 @@ def showall(gid:Optional[int]=None,
 
 @app.delete('/delete')
 def remove(data:Del):
+    print("hello world")
     
     if data.mail not in user:
         raise HTTPException(status_code=400,detail='user not found')
